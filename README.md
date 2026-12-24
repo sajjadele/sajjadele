@@ -7,6 +7,7 @@
 
 **Applied AI & LLM Systems Engineer** — Persian-first AI products, Telegram bots, and Android apps.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-sajjadele.github.io-0f766e?style=for-the-badge&logo=githubpages&logoColor=white)](https://sajjadele.github.io)
 [![Telegram](https://img.shields.io/badge/Telegram-@sajjadele85-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/sajjadele85)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sjadshakry87@gmail.com)
 
